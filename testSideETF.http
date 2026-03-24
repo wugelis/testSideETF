@@ -1,0 +1,6 @@
+@testSideETF_HostAddress = http://localhost:5160
+
+GET {{testSideETF_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
